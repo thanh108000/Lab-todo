@@ -1,0 +1,23 @@
+.app-container { max-width: 500px; margin: 50px auto; font-family: Arial; padding: 20px; border: 1px solid #ccc; }
+.top-bar { display: flex; gap: 10px; margin-bottom: 20px; }
+.search-input { flex: 1; padding: 8px; }
+.btn-create { background: #007bff; color: white; border: none; padding: 8px 15px; cursor: pointer; }
+
+.filter-bar { display: flex; gap: 5px; margin-bottom: 20px; }
+.btn-filter { flex: 1; padding: 8px; cursor: pointer; border: 1px solid #ccc; background: white; }
+.btn-filter.active { border: 2px solid #007bff; font-weight: bold; }
+
+.todo-item { display: flex; justify-content: space-between; padding: 10px; border-bottom: 1px solid #eee; align-items: center; }
+.task-name { cursor: pointer; flex: 1; }
+.task-name.done { text-decoration: line-through; color: gray; }
+.actions button { margin-left: 5px; cursor: pointer; background: none; border: none; font-size: 18px; }
+
+/* Modal Styles */
+.modal-overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); display: flex; justify-content: center; align-items: center; }
+.modal-content { background: white; padding: 20px; border-radius: 8px; width: 300px; }
+.modal-content input { width: 100%; padding: 8px; margin: 10px 0; box-sizing: border-box; }
+.input-error { border: 2px solid red; }
+.error-msg { color: red; font-size: 12px; margin: 0; }
+.modal-btns { display: flex; justify-content: flex-end; gap: 10px; margin-top: 10px; }
+
+.no-result { text-align: center; color: gray; margin-top: 20px; }
